@@ -1,0 +1,41 @@
+*{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: gray;
+        }
+        .tudo{
+            border: 2px solid white;
+            border-radius: 20px;
+            text-align: center;
+            margin: auto; 
+            color: white;
+            padding: 70px;
+            width: 550px;
+            background-color: black;
+        }
+        button{
+            padding: 5px;
+            border-radius: 10px;
+            font-weight: 700;
+            margin-top: 15px;
+        }
+        button:hover{
+
+            color: black;
+            opacity: 0.8;
+        }
+        button:active{
+            color: black;
+            opacity: 0.6;
+        }
+        h2{
+            font-style: italic;
+            margin-bottom: 20px;
+        }
